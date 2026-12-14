@@ -1,0 +1,10 @@
+{
+  "sourceHierarchyDatasets": {
+    "datasetTemplate": {
+      "location": "europe-southwest1",
+      "datasetIdPrefix": "history_"
+    }
+  },
+  "dataFreshness": "60s",
+  "appendOnly": {}
+}

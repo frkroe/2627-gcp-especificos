@@ -1,0 +1,49 @@
+# Data quality rules for the contractor's station inventory (BigQuery table inventory.stations).
+# Lab 4.1:  gcloud dataplex datascans create data-quality inventory-quality ... --data-quality-spec-file=catalog/dq_inventory.yaml
+#           gcloud dataplex datascans run inventory-quality --location=$REGION
+# The guard of Lab 5 (services/inventory-guard/main.py) checks exactly the same rules before loading a file.
+#
+# Publish the results to the catalog: they appear in BigQuery's "Data quality" tab too.
+catalogPublishingEnabled: true
+
+rules:
+  - uniquenessExpectation: {}
+    column: station_id
+    dimension: UNIQUENESS
+    description: Every station appears once
+
+  - nonNullExpectation: {}
+    column: name
+    dimension: COMPLETENESS
+    threshold: 1
+    description: Every station has a name
+
+  - rangeExpectation:
+      minValue: '0'
+      maxValue: '60'
+    column: capacity
+    dimension: VALIDITY
+    threshold: 1
+    description: Capacity between 0 and 60 docks (the biggest station has 40)
+
+  - setExpectation:
+      values:
+        - active
+        - works
+        - closed
+    column: status
+    dimension: VALIDITY
+    threshold: 1
+    description: Status is active, works or closed
+
+  - rowConditionExpectation:
+      sqlExpression: status != 'active' OR capacity > 0
+    dimension: CONSISTENCY
+    threshold: 1
+    description: An active station has at least one dock
+
+  - rowConditionExpectation:
+      sqlExpression: latitude BETWEEN 39.40 AND 39.55 AND longitude BETWEEN -0.45 AND -0.30
+    dimension: VALIDITY
+    threshold: 1
+    description: The station is inside Valencia

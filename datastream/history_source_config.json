@@ -1,0 +1,14 @@
+{
+  "includeObjects": {
+    "postgresqlSchemas": [
+      {
+        "schema": "public",
+        "postgresqlTables": [
+          {"table": "stations"}
+        ]
+      }
+    ]
+  },
+  "replicationSlot": "history_slot",
+  "publication": "ciclova_pub"
+}

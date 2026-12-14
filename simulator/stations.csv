@@ -1,0 +1,276 @@
+station_id,name,latitude,longitude,capacity
+1,C/GUILLEM DE CASTRO esquina con C/NA JORDANA,39.480042,-0.382929,25
+2,Salvador Giner - C. Museo,39.479889,-0.379748,15
+3,Plaza del Musico López Chavarri,39.476835,-0.380288,20
+4,Plaza de la Virgen - Bailía,39.476747,-0.375342,25
+5,Plaza Poeta Llorente,39.476895,-0.37114,15
+6,Guillem de Castro - San Pedro Pascual,39.472798,-0.384083,15
+7,Plaza del Mercado - Taula de Canvis,39.474872,-0.379185,19
+8,Plaza de la Reina - Mar,39.473881,-0.375298,9
+9,Plaza de Tetuán,39.474355,-0.36993,25
+10,Hospital - Horno del Hospital,39.470816,-0.38261,15
+11,Plaza Ayuntamiento - Cotanda,39.471186,-0.376784,27
+12,Calle Salvá - Calle Poeta Querol (Antigua ubicación MINYANA),39.471967,-0.37401,20
+13,Alfonso el Magnánimo - Nave,39.472062,-0.370874,24
+14,Huesca - Barón de Cárcer,39.468967,-0.379724,20
+15,Ribera - Plaza Ayuntamiento,39.469088,-0.375637,34
+16,"Colón, 60",39.470092,-0.370433,16
+17,Xátiva - Bailén (Estación del Norte),39.467468,-0.377259,30
+18,Colón 20-22,39.46831,-0.372965,25
+19,Juan Llorens - Quart,39.474369,-0.39159,15
+20,Quart - Fernando el Católico,39.475034,-0.387847,16
+21,Juan Llorens - Literato Gabriel Miró,39.472371,-0.390214,16
+22,Angel Guimerá - Juan Llorens,39.469787,-0.388353,15
+23,Fernando el Católico - Erudito Orellana,39.471628,-0.386178,19
+24,Fernando el Católico - Cuenca,39.469077,-0.384027,20
+25,"Alberique, 18 (Abastos)",39.467729,-0.38861,23
+26,San José de Calasanz - Salas Quiroga,39.466335,-0.385864,15
+27,San Vicente Martir - Doctor Vilá Barberá,39.463362,-0.381851,20
+28,Navarro Reverter - Grabador Esteve,39.471582,-0.367751,29
+29,Plaza América - Cirilo Amorós - Sorní,39.470112,-0.365299,20
+30,Cirilo Amorós - Jorge Juan (Mercado Colón),39.468601,-0.368499,20
+31,Salamanca - Conde Altea,39.467365,-0.365028,19
+32,Conde Altea - Almirante Cadarso,39.466006,-0.368247,20
+33,Germanías - Ruzafa,39.464818,-0.37399,20
+34,Regne de Valencia - Doctor Sumsi,39.464122,-0.369961,17
+35,Regne de Valencia - Almirante Cadarso,39.463749,-0.366994,20
+36,Plaza de los Fueros - Conde Trenor,39.479072,-0.375436,25
+37,Peris y Valero - Luis Santángel,39.460938,-0.366441,20
+38,Peris y Valero - Cabo Jubi,39.459402,-0.370249,15
+39,Peris y Valero - Cuba,39.457854,-0.373931,19
+40,"Barcas, 11",39.470466,-0.374824,26
+41,Antiguo: General Urrutia - Granada,39.458912,-0.364776,20
+42,Av. de la Plata (Museo Fallero),39.458781,-0.358658,20
+43,Escultor José Capuz - Oriente,39.459477,-0.361153,20
+44,Antigua: General Urrutia - Av. de la Plata,39.456429,-0.363014,19
+45,Hermanos Maristas - Amado Granel (Ant. General Urrutia),39.453819,-0.361855,15
+46,Pintor Luis Arcas - Inst. Obrero Valenciano,39.455509,-0.358787,20
+47,Autopista del Saler - Puente Monteolivete,39.456512,-0.355418,20
+48,Antonio Ferrandis - General Urrutia,39.450807,-0.358553,20
+49,Ricardo Muñoz Suay - María José Victoria Fuster (C.C. El Saler),39.452987,-0.35711,25
+50,Autopista del Saler - Antonio Ferrandis (C.C. El Saler),39.453318,-0.352859,40
+51,Moreras (Oceanográfico),39.452183,-0.347227,20
+52,Luis García Berlanga Martí - Menorca,39.456034,-0.34634,25
+53,Alameda - Pintor Maella,39.456764,-0.348139,25
+54,Plaza de Europa,39.459778,-0.35269,20
+55,Francia - Pintor Maella,39.459343,-0.348686,25
+56,Francia - Menorca,39.458421,-0.344405,15
+57,Alameda - Pintor Monleón,39.464476,-0.358256,20
+58,Plaza España,39.466218,-0.381586,20
+59,Baleares - Río Escalona,39.463088,-0.354549,15
+60,Baleares - Lebón,39.462231,-0.351776,19
+61,Vicent Vidal - Pintor Maella,39.461293,-0.34783,20
+62,Menorca - Baleares,39.459811,-0.342152,20
+63,Av Puerto 19 (Telefónica),39.467779,-0.358414,20
+64,Av. Puerto 61-63,39.466518,-0.354195,20
+65,Av. Puerto - Doctor Manuel Candela,39.465516,-0.350837,19
+66,Guillem de Anglesola - Av. Puerto,39.464271,-0.346261,25
+67,Juan Verdeguer - Toneleros,39.45886,-0.336798,14
+68,Av. Puerto - José Aguilar,39.462803,-0.341733,20
+69,Av. Puerto - Serrería,39.461952,-0.338721,25
+70,"Colón, 44",39.469588,-0.371242,20
+71,Av. Puerto - Plaza Tribunal de les Aigües,39.46038,-0.333531,20
+72,Ramiro de Maeztu - Peris Brell,39.467257,-0.346446,15
+73,Jerónimo Monsoriu - Industria,39.466259,-0.342879,20
+74,Plaza San Felipe Neri (Mercado Algirós),39.469949,-0.353734,20
+75,República Argentina - Campoamor,39.472113,-0.351701,25
+76,Campoamor - Músico Ginés,39.470083,-0.343461,19
+77,Molinell - Calderón de la Barca,39.484973,-0.365667,20
+78,Aragón - Vicente Sancho Tello,39.469945,-0.358688,20
+79,Aragón - Ernesto Ferrer,39.472779,-0.357242,20
+80,Amadeo de Saboya (frente Ayuntamiento),39.473742,-0.362298,25
+81,Micer Mascó - Rodriguez Fornos,39.475128,-0.360978,20
+82,Guillem de Castro (Torres de Quart),39.476056,-0.383914,15
+83,General Elio - Llano del Real,39.477585,-0.36697,25
+84,"Serrería, 67",39.467123,-0.335226,15
+85,Blasco Ibañez - Jaime Roig,39.479464,-0.364715,23
+86,Gaspar Aguilar - Vicente Parra,39.45524,-0.391193,20
+87,Blasco Ibañez - Doctor Gómez Ferrer (Clínico),39.478518,-0.36188,33
+88,"Blasco Ibañez, 28 (F. Geografía e Historia)",39.477512,-0.361142,40
+89,"Blasco Ibañez, 23 (F. Filosofía y Psicología)",39.477802,-0.359318,30
+90,"Blasco Ibañez, 32 (F. Filología)",39.476734,-0.358967,40
+91,Grabador Jordan - Escultor Pastor,39.444125,-0.367573,15
+92,Blasco Ibañez - Aragón,39.47586,-0.355968,20
+93,Blasco Ibañez - Poeta Durán Tortajada,39.472282,-0.343809,38
+94,Blasco Ibañez - Clariano,39.475378,-0.351583,20
+95,Naranjos (Magisterio),39.479835,-0.346119,33
+96,Blasco Ibañez - Yecla,39.473554,-0.348214,21
+97,Blasco Ibañez 121,39.473068,-0.343132,23
+98,Justo y Pastor - Duque de Gaeta,39.46968,-0.348442,15
+99,Blasco Ibañez 166 - Pintor José Mongrell,39.471344,-0.340484,21
+100,Blasco Ibañez - Mestre Ripoll,39.471634,-0.33815,20
+101,Marino Blas de Lezo (estación Cabañal Adif),39.470229,-0.334842,30
+102,Ramón Llull - Serpis,39.475833,-0.34672,20
+103,Rubén Darío - Plaza Fray Luis Colomer,39.478453,-0.352371,15
+104,Albalat dels Tarongers - Paseo Facultades,39.478386,-0.347275,20
+105,Aularios Universidad de Valencia,39.478351,-0.344395,30
+106,Albalat dels Tarongers - Professor Ernest Lluch,39.476744,-0.341387,25
+107,Campillo de Altobuey (Polideportivo),39.474856,-0.336408,15
+108,Luís Peixó 20,39.473826,-0.333915,15
+109,Naranjos - Ingeniero Fausto Elio,39.476819,-0.33351,20
+110,UPV Trinquet,39.48074,-0.33668,30
+111,UPV Galileo,39.480664,-0.339508,30
+112,Manuel Broseta i Pont - Naranjos,39.47858,-0.342275,40
+113,UPV Caminos,39.481276,-0.343611,38
+114,UPV Informática,39.481804,-0.346591,30
+115,Cataluña - Doctor Vicente Zaragozá,39.481562,-0.352148,16
+116,Doctor Vicente Zaragozá - Ramón Asensio,39.483253,-0.357561,15
+117,Gascó Oliag - Primado Reig,39.479251,-0.357065,30
+118,Gómez Ferrer - Álvaro de Bazán,39.480466,-0.360416,20
+119,Jaime Roig - Bachiller,39.48252,-0.363226,20
+120,Doctor Vicente Zaragozá - Emilio Baró,39.48488,-0.362046,18
+121,Murta - Sant Eperit,39.486182,-0.358771,15
+122,Músico Hipólito Martínez - Diógenes López Mecho,39.484485,-0.354066,15
+123,Albocácer - Vinaroz,39.487671,-0.364841,20
+124,Azagador de Alboraya - Dolores Marqués,39.488501,-0.361955,25
+125,"Masquefa, 42 - 44",39.489693,-0.358618,15
+126,Alfahuir - José Chabas Bordehore,39.493098,-0.360104,20
+127,Alfahuir - Duque de Mandas,39.490591,-0.364446,20
+128,Alfahuir - Peñiscola,39.488766,-0.367544,25
+129,Almazora - Benimuslem,39.485975,-0.369945,20
+130,Convento Carmelitas - Alboraya,39.483238,-0.37021,15
+131,"CALLE SANTA AMALIA  2, esquina POETA BODRIA",39.481417,-0.372912,20
+132,Platero Suárez - Milagrosa,39.485286,-0.373434,15
+133,Alfambra - Poeta Monmeneu,39.482756,-0.375882,15
+134,Maximiliano Thous - Luz Casanova,39.487656,-0.373339,20
+135,Constitución - Reus,39.485702,-0.378501,20
+136,Economista Gay - Constitución,39.489941,-0.37561,20
+137,Economista Gay - Luis Crumiere,39.489033,-0.379896,20
+138,San Pancracio - Periodista Llorente,39.48819,-0.384222,20
+139,Reus - Alquería de la Estrella,39.485706,-0.382873,15
+140,Campanar - Nicasio Benlloch,39.488004,-0.3896,20
+141,Gregorio Gea - Padre Ferris,39.483268,-0.385156,20
+142,Gregorio Gea - Profesor Beltrán Báguena,39.48192,-0.389659,25
+143,Pio XII - Menéndez PIdal (Nuevo Centro),39.479537,-0.390936,30
+144,Marqués de San Juan - Diputat Lluís Lucía,39.478779,-0.39548,15
+145,Plaza Badajoz,39.481547,-0.398395,15
+146,Av. Campanar (La Fe),39.484738,-0.39116,30
+147,Pie de la Cruz - Rejas,39.473201,-0.380207,15
+148,C/Xàtiva 30-32,39.467145,-0.375378,35
+149,Peris y Valero - Salamanca,39.462934,-0.361795,20
+151,Jerónimo Monsoriu - Alcalde Cano Coloma,39.464669,-0.337117,20
+152,Reina Doña María - Cádiz,39.460925,-0.372705,15
+153,Llano de la Zaidía - Doctor Olóriz,39.483058,-0.380591,24
+154,Pescadores - Progreso,39.469876,-0.329554,15
+155,Salamanca - Reina Doña Germana,39.464953,-0.363078,20
+156,Puerto Rico - Cuba,39.460964,-0.376345,15
+157,Pérez Galdós - Marqués de Zenete,39.464052,-0.387366,20
+158,Doctor Lluch - Virgen del Sufragio,39.466698,-0.327719,15
+159,Francisco Cubells - San José de la Vega,39.463449,-0.334722,17
+160,José María de Haro - Justo y Pastor,39.467336,-0.338981,20
+161,Mediterráneo - Plaza Cruz de Cañamelar,39.467969,-0.331726,15
+162,Armada Española - Mariano Cuber,39.463604,-0.329795,19
+163,Paseo Neptuno 32-34,39.464437,-0.323401,20
+164,Pavía - Columbretes,39.46846,-0.324634,17
+165,Pavía - Espadán,39.471409,-0.32457,20
+166,Don Vicente Guillot - Progreso,39.473349,-0.328811,15
+167,Pavía - Acequia de la Cadena,39.474908,-0.32461,20
+168,Malvarrosa - Río Tajo,39.476871,-0.327887,15
+169,Pavía (Instituto Isabel de Villena),39.478785,-0.324645,20
+170,Isabel de Villena - Mendizábal,39.482973,-0.325334,20
+171,Gran Canaria - Ingeniero Manuel Maese,39.48306,-0.329008,15
+172,Pío XII - Campanar,39.481462,-0.393345,20
+173,Pío XII - Monestir de Poblet,39.484541,-0.394678,20
+174,Monduber - Peset Aleixandre,39.489438,-0.386647,19
+175,Juan XXIII - Domingo Gómez,39.492589,-0.382712,15
+176,Cno. Moncada - Pedro Patricio Mey,39.492017,-0.378853,20
+177,Alcudia de Crespins - Pedro Patricio Mey,39.493545,-0.373488,15
+178,Reig Genovés - Ramón Contreras Mongrell,39.492216,-0.370506,20
+179,Av. de la Plata - Zapadores,39.455472,-0.366426,23
+180,Doctor Waksman - Nieves,39.456021,-0.370683,20
+181,"Zapadores, 23",39.457999,-0.368191,15
+182,Ausias March - Pianista Amparo Iturbi,39.455432,-0.374965,21
+183,Ausias March - Av. de la Plata,39.45262,-0.372284,18
+184,Bombero Ramón Duart - Hermanos Maristas,39.452782,-0.36557,15
+185,Ebanista Caselles - Ausias March,39.450044,-0.370503,15
+186,Benifairó de Valldigna - Joaquín Benlloch,39.450391,-0.374015,14
+187,Ángel Villena - Ausias March,39.44796,-0.368818,15
+188,Hospital Nueva Fe (consultas externas),39.444621,-0.375158,40
+189,Hospital Nueva Fe (administración),39.444779,-0.377065,30
+190,Cra. Malilla - Bulevar Sur,39.446526,-0.380022,15
+191,Esparraguera - Cra. Malilla,39.450329,-0.378866,15
+192,Cra. Malilla - Oltá,39.452637,-0.378714,20
+193,Uruguay - Carteros,39.455146,-0.386718,20
+194,Estación AVE Joaquín Sorolla,39.460772,-0.381799,40
+195,Giorgeta - Roig de Corella,39.459384,-0.384281,16
+196,Jerónimo Muñoz - Gaspar Aguilar,39.459575,-0.388066,15
+197,Fontanars dels Aforins - Jacinto Labaila,39.458184,-0.392333,15
+198,Fontanars dels Aforins - Vall d'Uixó,39.46088,-0.395316,20
+199,Beato Nicolás Factor - Convento de Jesús,39.461588,-0.391558,15
+200,Av. del Cid - Julián Peña,39.467737,-0.393214,15
+201,Perez Galdós - Nou Moles,39.471712,-0.393668,20
+202,Pechina - Teruel,39.476222,-0.393334,20
+203,Reina Violante - Escultor García Mas,39.484609,-0.401182,15
+204,Corts Valencianes - General Avilés,39.485843,-0.396587,20
+205,Nicasio Benlloch - Amics dels Corpus,39.489287,-0.39309,24
+206,Periodista Gil Sumbiela - Poeta Serrano Clavero,39.492712,-0.389007,15
+207,"Giorgeta, 64",39.455393,-0.381905,15
+208,Carteros - Mossen Febrer,39.451692,-0.388578,20
+209,Gaspar Aguilar - Músico Penella,39.451903,-0.393283,17
+210,Campos Crespo - Juan de Garay,39.455553,-0.396716,15
+211,Fray Junípero Serra - Vall d'Uixó,39.458726,-0.397757,15
+212,Fray Juanípero Serra - Torrente,39.461484,-0.400396,15
+213,Archiduque Carlos - José María Mortes Lerma,39.463165,-0.396972,15
+214,"Santa Cruz de Tenerife, 21",39.464932,-0.400576,15
+215,Músico Ayllón - Francisco Dolz,39.465671,-0.396748,15
+216,Av. del Cid - Burgos,39.469162,-0.399461,17
+217,Pintor Stolz - Nueve de Octubre,39.470328,-0.404596,25
+218,Olimpia Arozena Torres - Juan Bautista Vives,39.47074,-0.397384,15
+219,Castán Tobeñas - Rincon de Ademuz,39.472657,-0.40303,18
+220,Castán Tobeñas - Patriques,39.473855,-0.398321,16
+221,Manuel de Falla - Hernández Lázaro,39.47527,-0.402853,20
+222,Maestro Rodrigo - Manuel de Falla,39.476893,-0.397282,20
+223,Valle de la Ballestera - Hospital Nueve de Octubre,39.478558,-0.401187,20
+224,Jorge Comin (Metge) - Terrateig,39.480568,-0.403588,20
+225,Padre Barranco - Carlos Ruano Llopis (Pintor),39.488107,-0.401142,20
+226,Corts Valencianes - La Safor,39.490864,-0.398859,30
+227,San Clemente - Hospital Arnau de Vilanova,39.490248,-0.402931,20
+228,Doctor Nicasio Benlloch - L'Horta Sud,39.493692,-0.398671,15
+229,Aitana - Florista,39.493104,-0.394806,16
+230,Poeta Serrano Clavero - General Llorens,39.49475,-0.386784,15
+231,Alcañiz - Cambrils,39.495072,-0.378621,15
+232,San Vicente Paul - Santiago Rusiñol,39.494644,-0.365753,15
+233,San Juan Bosco - Santiago Rusiñol,39.49716,-0.369437,15
+234,Plaza Músico Espí,39.496499,-0.373644,15
+235,Conde Torrefiel - Cecilio Plá,39.498045,-0.377203,15
+236,Rio Segre - Rafael Company,39.495066,-0.382278,15
+237,Levante U.D. - Ecuador,39.494758,-0.391038,15
+238,San Jose Artesano - Francisco Morote Greus,39.497449,-0.394383,15
+239,Florista - T4 (Palau de Congressos),39.496985,-0.399964,20
+240,Camp del Turia - Corts Valencianes,39.495004,-0.401547,20
+241,La Vall d'Albaida - Corts Valencianes,39.492978,-0.40189,15
+242,La Safor - Maestro Rodrigo,39.487907,-0.404197,15
+243,Albacete - Maluquer,39.46282,-0.384542,18
+244,Valle de la Ballestera - Pio Baroja,39.478506,-0.406136,20
+245,Nueve de Octubre - Cieza,39.47213,-0.40527,20
+246,Tres Cruces - Hospital General,39.46909,-0.406509,20
+247,Tres Cruces - Músico Ayllón,39.46741,-0.405573,15
+248,Tres Cruces - Jose Maria Mortes Lerma,39.46284,-0.404969,20
+249,Tres Cruces - Segunda República Española,39.459506,-0.40274,15
+250,Tres Cruces - Pio XI,39.456352,-0.400807,15
+251,Arquitecto Segura del Lago - Camino Nuevo de Picaña,39.45583,-0.404413,15
+252,Dels Gremis - Campos Crespo,39.450288,-0.403574,20
+253,José Meliá Castelló - Campos Crespo,39.452726,-0.401101,15
+254,Doctor Tomás Sala - Carteros,39.447714,-0.389917,19
+255,Tomas de Villarroya - San Vicente,39.447703,-0.386029,18
+256,Tres Forques - Turís,39.463963,-0.392235,15
+257,"Plaza Salvador Soria, 8",39.445251,-0.389104,20
+258,Pintor Rafael Solves - Jose Soto Mico,39.439828,-0.389137,15
+259,Pio IX - Músico Cabanilles,39.44546,-0.393015,20
+260,Traginers - Pedrapiquers,39.459556,-0.407218,20
+261,Plaza Xuquer - Vinalopó,39.476676,-0.350377,19
+262,Tres Forques - Colonia Española de Mexico,39.463472,-0.409226,20
+263,Padre Esteban Pernet - Casa Misericordia,39.467043,-0.409645,18
+264,Av. del Cid - Marconi,39.46916,-0.414433,20
+265,Alcasser - Poeta Alberto Lista,39.470973,-0.408117,15
+266,Canal de Navarrés - Maestro Rodrigo,39.490289,-0.406371,18
+267,Beniferri - Vicent Tomás Martí,39.494168,-0.405929,15
+268,"Plaza Luis Cano, 5",39.501445,-0.418494,10
+269,"Campamento, 81",39.499907,-0.426264,15
+270,Ninot - Regino Mas,39.500075,-0.392889,16
+271,Salvador Cerveró - Carlos Cortina,39.499279,-0.389891,15
+272,Vicente la Roda - Ingeniero Fausto Elio,39.480623,-0.33219,15
+273,Moraira - Alta del Mar,39.450305,-0.333272,15
+274,San Francisco de Paula - Castell de Pop,39.44807,-0.333188,15
+275,Moreras - Rona de Nazaret,39.452305,-0.335065,20
+276,Veles e Vents,39.461975,-0.323765,20

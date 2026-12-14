@@ -1,0 +1,19 @@
+# Personal configuration
+config.env
+
+# Never commit credentials
+*.json
+!datastream/*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+.DS_Store
+
+# Terraform (extras E8): local state and your own values stay on your laptop
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars

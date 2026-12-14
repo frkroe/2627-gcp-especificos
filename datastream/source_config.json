@@ -1,0 +1,17 @@
+{
+  "includeObjects": {
+    "postgresqlSchemas": [
+      {
+        "schema": "public",
+        "postgresqlTables": [
+          {"table": "stations"},
+          {"table": "bikes"},
+          {"table": "riders"},
+          {"table": "trips"}
+        ]
+      }
+    ]
+  },
+  "replicationSlot": "datastream_slot",
+  "publication": "ciclova_pub"
+}

@@ -1,0 +1,10 @@
+{
+  "sourceHierarchyDatasets": {
+    "datasetTemplate": {
+      "location": "europe-southwest1",
+      "datasetIdPrefix": "cdc_"
+    }
+  },
+  "dataFreshness": "60s",
+  "merge": {}
+}

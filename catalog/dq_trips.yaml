@@ -1,0 +1,30 @@
+# Extras E4: data quality rules for the replicated trips (BigQuery table cdc_public.trips).
+# Add one rule of your own, then update and run the scan (see extras-day2.md, E4).
+catalogPublishingEnabled: true
+
+rules:
+  - uniquenessExpectation: {}
+    column: trip_id
+    dimension: UNIQUENESS
+    description: Every trip appears once
+
+  - setExpectation:
+      values:
+        - in_progress
+        - completed
+    column: status
+    dimension: VALIDITY
+    threshold: 1
+    description: A trip is in progress or completed
+
+  - rowConditionExpectation:
+      sqlExpression: status != 'completed' OR (end_time IS NOT NULL AND end_station_id IS NOT NULL)
+    dimension: COMPLETENESS
+    threshold: 1
+    description: A completed trip has an end time and an end station
+
+  - rowConditionExpectation:
+      sqlExpression: end_time IS NULL OR end_time >= start_time
+    dimension: VALIDITY
+    threshold: 1
+    description: Nobody returns a bike before renting it

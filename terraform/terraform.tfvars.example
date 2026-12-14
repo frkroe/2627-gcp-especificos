@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars (never committed) and fill in:
+#   cp terraform.tfvars.example terraform.tfvars
+
+project_id = "changeme"      # same as PROJECT_ID in config.env
+alias      = "changeme"      # same as ALIAS in config.env
+
+# the default compute service account: echo $SA_DEFAULT
+sa_default = "<PROJECT_NUMBER>-compute@developer.gserviceaccount.com"
+
+# the image Lab 5.1 built for inventory-guard:
+#   gcloud run services describe inventory-guard --region=$REGION --format="value(spec.template.spec.containers[0].image)"
+guard_image = "changeme"
